@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Wispr Flow — Landing Page Clone
 
-## Getting Started
+A frontend recreation of the **Wispr Flow** landing page, inspired by its modern approach to voice dictation, clean visual design, and interactive storytelling.
 
-First, run the development server:
+The project focuses on recreating the original website's visual experience through carefully structured sections, smooth scrolling, typography, animations, and responsive UI elements.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## ✨ Features
+
+- **Modern Landing Page:** A multi-section landing page inspired by Wispr Flow's original website.
+- **Interactive Hero Section:** A visually engaging introduction with prominent calls to action.
+- **Smooth Scrolling:** Fluid scrolling experience using Lenis.
+- **Scroll-based Animations:** Animated sections and visual transitions to create a more engaging browsing experience.
+- **Product Showcase:** Dedicated sections highlighting the product experience, personalization, and privacy.
+- **Testimonials & FAQs:** Structured content sections for product information and user feedback.
+- **Responsive UI:** Designed to provide a consistent browsing experience across screen sizes.
+- **Custom Typography:** A combination of editorial serif, sans-serif, and monospace fonts.
+- **Micro-interactions:** Subtle hover effects, animated elements, and visual feedback.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React framework |
+| React | UI development |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling and layout |
+| GSAP | Animations |
+| Lenis | Smooth scrolling |
+| Lucide React | Icons |
+
+## 🎨 Design Approach
+
+The implementation focuses on:
+
+- A warm, cream-based visual palette.
+- Minimalist layouts with clear visual hierarchy.
+- Editorial typography paired with modern UI fonts.
+- Purposeful animations and transitions.
+- Consistent spacing, alignment, and visual balance.
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm (or another compatible package manager)
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Mskritika20/Whisper-flow-clone.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Whisper-flow-clone
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📁 Project Structure
+
+```text
+Whisper-flow-clone/
+│
+├── app/
+│   ├── page.tsx
+│   ├── layout.tsx
+│   └── globals.css
+│
+├── components/
+│   ├── sections/
+│   └── ...
+│
+├── public/
+│
+├── package.json
+├── tsconfig.json
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📌 Project Scope
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This is an independent frontend recreation inspired by the Wispr Flow website.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+It focuses on the landing page, visual presentation, animations, and user interface. It is not an implementation of Wispr Flow's underlying voice recognition or transcription engine.
 
-## Learn More
+## 🔮 Future Improvements
 
-To learn more about Next.js, take a look at the following resources:
+- Further refine responsive layouts and mobile interactions.
+- Improve accessibility and keyboard navigation.
+- Optimize animations and page performance.
+- Explore additional interactive product demonstrations.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📄 License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is intended for educational and portfolio purposes. Wispr Flow is a product and brand of its respective owners. This project is not affiliated with or endorsed by Wispr Flow.
